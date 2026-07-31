@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIU Intelligence — Design System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body
+  data-page="index"
+  data-title="Design System"
+  data-subtitle="Profound-cloned tokens, components &amp; element naming — white theme">
+<div class="app">
+  <main class="main">
+    <div class="content stack">
+
+      <article class="card">
+        <div class="card__head">
+          <div>
+            <h3 class="card__title">Dashboard pages</h3>
+            <p class="card__subtitle">All seven prototype screens, rebuilt on the cloned design system</p>
+          </div>
+        </div>
+        <div class="rank-list">
+          <a class="rank-row" href="social-media-performance.html"><span class="rank-row__label">Social Media Performance</span><span class="rank-row__value rank-row__value--muted">Instagram · cached snapshot</span></a>
+          <a class="rank-row" href="competitive-intelligence.html"><span class="rank-row__label">Competitive Intelligence</span><span class="rank-row__value rank-row__value--muted">SoV · overlap · win rate</span></a>
+          <a class="rank-row" href="serp-recon.html"><span class="rank-row__label">SERP Recon</span><span class="rank-row__value rank-row__value--muted">Keyword gaps · CAC</span></a>
+          <a class="rank-row" href="market-momentum.html"><span class="rank-row__label">Market Momentum</span><span class="rank-row__value rank-row__value--muted">Category trajectory</span></a>
+          <a class="rank-row" href="creator-reputation.html"><span class="rank-row__label">Creator &amp; Reputation</span><span class="rank-row__value rank-row__value--muted">Seeding · earned media</span></a>
+          <a class="rank-row" href="search-landscape.html"><span class="rank-row__label">Search Landscape &amp; Keywords</span><span class="rank-row__value rank-row__value--muted">AI citations · economics</span></a>
+          <a class="rank-row" href="weekly-operating-plan.html"><span class="rank-row__label">Weekly Operating Plan</span><span class="rank-row__value rank-row__value--muted">Evidence · action list</span></a>
+        </div>
+      </article>
+
+      <section class="grid grid--2">
+        <article class="card">
+          <div class="card__head"><div><h3 class="card__title">Color — surfaces &amp; text</h3><p class="card__subtitle">Warm-neutral ramp · contrast measured against the page background</p></div></div>
+          <table class="data-table">
+            <thead><tr><th>Token</th><th>Value</th><th>Contrast</th></tr></thead>
+            <tbody>
+              <tr><td><span class="legend__dot" style="background:#f7f7f5;border:1px solid #dcdcd7;display:inline-block;margin-right:8px"></span><span class="mono">--bg-page</span></td><td class="mono">#f7f7f5</td><td class="mono faint">—</td></tr>
+              <tr><td><span class="legend__dot" style="background:#fff;border:1px solid #dcdcd7;display:inline-block;margin-right:8px"></span><span class="mono">--bg-card</span></td><td class="mono">#ffffff</td><td class="mono faint">—</td></tr>
+              <tr><td><span class="legend__dot" style="background:#f2f2ef;border:1px solid #dcdcd7;display:inline-block;margin-right:8px"></span><span class="mono">--bg-inset</span></td><td class="mono">#f2f2ef</td><td class="mono faint">—</td></tr>
+              <tr><td><span class="legend__dot" style="background:#e8e8e4;display:inline-block;margin-right:8px"></span><span class="mono">--border</span></td><td class="mono">#e8e8e4</td><td class="mono faint">—</td></tr>
+              <tr><td><span class="legend__dot" style="background:#16161a;display:inline-block;margin-right:8px"></span><span class="mono">--text-primary</span></td><td class="mono">#16161a</td><td class="mono faint">16.8:1</td></tr>
+              <tr><td><span class="legend__dot" style="background:#5c5c5f;display:inline-block;margin-right:8px"></span><span class="mono">--text-secondary</span></td><td class="mono">#5c5c5f</td><td class="mono faint">6.2:1</td></tr>
+              <tr><td><span class="legend__dot" style="background:#71716e;display:inline-block;margin-right:8px"></span><span class="mono">--text-tertiary</span></td><td class="mono">#71716e</td><td class="mono faint">4.6:1</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="card">
+          <div class="card__head"><div><h3 class="card__title">Color — accents</h3><p class="card__subtitle">Accents deepened to pass AA as text; vivid variants for chart fills</p></div></div>
+          <table class="data-table">
+            <thead><tr><th>Token</th><th>Accent (text)</th><th>Vivid (fills)</th></tr></thead>
+            <tbody>
+              <tr><td><span class="legend__dot" style="background:#e07000;display:inline-block;margin-right:8px"></span><span class="mono">orange</span></td><td class="mono">#e07000</td><td class="mono faint">#ff8000</td></tr>
+              <tr><td><span class="legend__dot" style="background:#12a596;display:inline-block;margin-right:8px"></span><span class="mono">teal</span></td><td class="mono">#12a596</td><td class="mono faint">#23c4b2</td></tr>
+              <tr><td><span class="legend__dot" style="background:#8b45d6;display:inline-block;margin-right:8px"></span><span class="mono">purple</span></td><td class="mono">#8b45d6</td><td class="mono faint">#a855f7</td></tr>
+              <tr><td><span class="legend__dot" style="background:#2a66c2;display:inline-block;margin-right:8px"></span><span class="mono">blue</span></td><td class="mono">#2a66c2</td><td class="mono faint">#5b9dff</td></tr>
+              <tr><td><span class="legend__dot" style="background:#3a8540;display:inline-block;margin-right:8px"></span><span class="mono">green</span></td><td class="mono">#3a8540</td><td class="mono faint">#63c132</td></tr>
+            </tbody>
+          </table>
+          <p class="muted mt-16" style="font-size:12px;line-height:1.6">
+            Apply an accent by adding <span class="mono">.is-orange</span>, <span class="mono">.is-teal</span>,
+            <span class="mono">.is-purple</span>, <span class="mono">.is-blue</span> or <span class="mono">.is-green</span> to a
+            <span class="mono">.card</span>, <span class="mono">.tag</span> or <span class="mono">.acc-row</span> — it sets
+            <span class="mono">--stat-accent</span> and <span class="mono">--stat-tint</span> for everything inside.
+          </p>
+        </article>
+      </section>
+
+      <article class="card">
+        <div class="card__head"><div><h3 class="card__title">Type scale</h3><p class="card__subtitle">Geist for UI · JetBrains Mono for data — tabular figures throughout</p></div></div>
+        <table class="data-table">
+          <thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Used for</th><th>Sample</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">--text-page-title</td><td class="num">25px</td><td class="num">620</td><td>Page heading</td><td style="font-size:25px;font-weight:620;letter-spacing:-.025em">SERP Recon</td></tr>
+            <tr><td class="mono">--text-metric-value</td><td class="num">30px</td><td class="num">620</td><td>Big number</td><td style="font-size:30px;font-weight:620;letter-spacing:-.03em">2.7m</td></tr>
+            <tr><td class="mono">--text-card-title</td><td class="num">15px</td><td class="num">600</td><td>Card heading</td><td style="font-size:15px;font-weight:600;letter-spacing:-.014em">Volume Estimates</td></tr>
+            <tr><td class="mono">--text-body</td><td class="num">13px</td><td class="num">400</td><td>Default UI text</td><td>Estimated total prompts</td></tr>
+            <tr><td class="mono">--text-desc</td><td class="num">12px</td><td class="num">400</td><td>Helper / subtitle</td><td class="muted">using this keyword</td></tr>
+            <tr><td class="mono">--text-micro</td><td class="num">11px</td><td class="num">600</td><td>Uppercase labels, tags</td><td class="kicker">Metrics</td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <section class="grid grid--2">
+        <article class="card">
+          <div class="card__head"><div><h3 class="card__title">Pills &amp; chips</h3></div></div>
+          <div class="row" style="flex-wrap:wrap;gap:10px">
+            <button class="pill">Region</button>
+            <button class="pill pill--primary">+ Track as topic</button>
+            <button class="pill pill--status"><span class="dot"></span> Autonomous · 2h ago</button>
+          </div>
+          <div class="row mt-16" style="flex-wrap:wrap;gap:10px">
+            <span class="chip">Default chip</span>
+            <span class="chip chip--dark">Rising</span>
+            <span class="chip chip--outline">Stable</span>
+            <span class="chip chip--mono chip--outline">312 probes run</span>
+          </div>
+          <div class="row mt-16" style="flex-wrap:wrap;gap:10px">
+            <span class="tag is-orange">Emerging</span>
+            <span class="tag is-green">Advancing</span>
+            <span class="tag is-blue">Leading</span>
+            <span class="tag">Establishing</span>
+          </div>
+          <div class="row mt-16" style="flex-wrap:wrap;gap:10px">
+            <span class="status-chip status-chip--good"><span class="dot"></span>On track</span>
+            <span class="status-chip status-chip--warn">Publish + index</span>
+            <span class="status-chip status-chip--bad"><span class="dot"></span>Negative spike</span>
+            <span class="status-chip status-chip--info"><span class="dot"></span>You cited</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__head"><div><h3 class="card__title">Metric block</h3><p class="card__subtitle">The Profound "Total volume" pattern</p></div></div>
+          <div class="metric__label">Total volume</div>
+          <div class="metric__desc">Estimated total prompts using this keyword</div>
+          <div class="metric__value">2.7m</div>
+          <div class="metric__delta metric__delta--up">↑ 6pts</div>
+          <div class="divider"></div>
+          <div class="metric__compare">vs 260 industry avg</div>
+          <div class="meter mt-12 is-green"><div class="meter__fill" style="width:64%"></div><div class="meter__marker" style="left:48%"></div></div>
+        </article>
+      </section>
+
+      <section class="grid grid--2">
+        <article class="card">
+          <div class="card__head"><div><h3 class="card__title">Progressive disclosure</h3><p class="card__subtitle">How secondary detail stays out of the default view</p></div></div>
+
+          <p class="readout"><b>.readout</b> — the answer-first line. States the conclusion so the card is readable in one glance.</p>
+
+          <div class="rank-list mt-16">
+            <div class="rank-row"><span class="rank-row__label">Top item</span><span class="rank-row__value">₹6.4L</span></div>
+            <div class="rank-row"><span class="rank-row__label">Second item</span><span class="rank-row__value">₹4.1L</span></div>
+          </div>
+
+          <details class="disclosure">
+            <summary><span class="lbl-closed">Show more (.disclosure)</span><span class="lbl-open">Show less</span></summary>
+            <div class="disclosure__body">
+              <p class="muted" style="font-size:12px;line-height:1.6">Built on native <span class="mono">&lt;details&gt;</span> — keyboard accessible and screen-reader correct with no JS. The label swaps automatically, so a card never reads "Show more" while open. Charts inside render lazily on first expand.</p>
+            </div>
+          </details>
+
+          <button class="card__more">Card-level action (.card__more)</button>
+        </article>
+
+        <article class="card">
+          <div class="card__head"><div><h3 class="card__title">States</h3><p class="card__subtitle">Loading, empty, error and stale</p></div></div>
+
+          <p class="kicker faint">Loading</p>
+          <div class="mt-8">
+            <div class="skeleton skeleton--value"></div>
+            <div class="skeleton skeleton--text mt-8" style="width:70%"></div>
+            <div class="skeleton skeleton--text" style="width:45%"></div>
+          </div>
+
+          <p class="kicker faint mt-20">Error</p>
+          <div class="state-error mt-8">
+            <span>Live pull failed</span>
+            <button class="pill" style="height:24px">Retry</button>
+          </div>
+
+          <p class="kicker faint mt-20">Stale</p>
+          <div class="mt-8"><span class="stale-note">Cached snapshot · 3 Jul</span></div>
+
+          <p class="kicker faint mt-20">Empty</p>
+          <div class="empty">
+            <div class="empty__title">No channels connected</div>
+            <p class="empty__text">Says what's missing and how to fix it — never a bare dash.</p>
+            <button class="pill mt-8">Connect a channel</button>
+          </div>
+        </article>
+      </section>
+
+      <article class="card">
+        <div class="card__head"><div><h3 class="card__title">Priority alert &amp; metric strip</h3><p class="card__subtitle">Tier-1 components — the first two things on every page</p></div></div>
+        <div class="alert">
+          <span class="alert__icon">!</span>
+          <div class="alert__body">
+            <div class="alert__title">The single thing that needs attention</div>
+            <p class="alert__text">One sentence of consequence, then the action. Never more than two lines.</p>
+          </div>
+          <div class="alert__action"><button class="pill pill--primary">Take action</button></div>
+        </div>
+        <div class="metric-strip mt-16">
+          <div class="metric-strip__cell">
+            <div class="metric-strip__label">Headline metric</div>
+            <div class="metric-strip__value">35%</div>
+            <div class="metric-strip__foot"><span class="up">↑ 6pts</span> vs 6mo ago</div>
+          </div>
+          <div class="metric-strip__cell metric-strip__cell--flag" style="--stat-tint:var(--tint-negative)">
+            <div class="metric-strip__label">Flagged metric</div>
+            <div class="metric-strip__value">64<small>/100</small></div>
+            <div class="metric-strip__foot"><span class="down">↓ 6pts</span> at risk</div>
+          </div>
+          <div class="metric-strip__cell">
+            <div class="metric-strip__label">Third metric</div>
+            <div class="metric-strip__value">45%</div>
+            <div class="metric-strip__foot"><span class="up">↑ 4pts</span> 4 flags</div>
+          </div>
+          <div class="metric-strip__cell">
+            <div class="metric-strip__label">Fourth metric</div>
+            <div class="metric-strip__value">3</div>
+            <div class="metric-strip__foot">₹6.4L/mo</div>
+          </div>
+        </div>
+        <p class="muted mt-16" style="font-size:12px;line-height:1.6">
+          The strip replaces a row of near-empty KPI cards — same numbers, one border instead of six.
+          Add <span class="mono">.metric-strip__cell--flag</span> with a tint to mark the metric that needs attention.
+        </p>
+      </article>
+
+
+      <article class="card">
+        <div class="card__head"><div><h3 class="card__title">Interactions</h3><p class="card__subtitle">Every control here is live — click anything</p></div></div>
+
+        <div class="grid grid--2" style="gap:24px">
+          <div>
+            <p class="kicker faint">Menu &amp; search</p>
+            <div class="row row--wrap mt-12" style="gap:10px">
+              <div class="menu-wrap">
+                <button class="pill" data-menu>Sort by <span data-menu-label>Volume</span> ⌄</button>
+                <div class="menu" role="listbox" hidden>
+                  <div class="menu__label">Sort by</div>
+                  <button class="menu__item" role="option" data-value="vol" data-label="Volume" aria-selected="true">Volume</button>
+                  <button class="menu__item" role="option" data-value="cpc" data-label="CPC">CPC</button>
+                  <button class="menu__item" role="option" data-value="gap" data-label="Gap size">Gap size</button>
+                </div>
+              </div>
+              <label class="search" data-search-for="#demo-table">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                <input type="search" placeholder="Filter rows" aria-label="Filter demo rows">
+                <button type="button" class="search__clear" aria-label="Clear" hidden>×</button>
+              </label>
+            </div>
+
+            <p class="kicker faint mt-24">Toggle &amp; segmented</p>
+            <div class="row row--wrap mt-12" style="gap:16px">
+              <label class="switch">
+                <input type="checkbox" data-toggle-target="[data-gaps-only]">
+                <span class="switch__track"></span> Gaps only
+              </label>
+              <div class="segmented" role="group" aria-label="Range">
+                <button data-value="7d" aria-pressed="false">7d</button>
+                <button data-value="30d" aria-pressed="true">30d</button>
+                <button data-value="90d" aria-pressed="false">90d</button>
+              </div>
+            </div>
+
+            <p class="kicker faint mt-24">Feedback</p>
+            <div class="row row--wrap mt-12" style="gap:8px">
+              <button class="pill" data-action="toast" data-title="Saved" data-text="Changes applied to this view.">Success toast</button>
+              <button class="pill" data-action="toast" data-title="Heads up" data-text="Live pull unavailable — showing cached data." data-kind="warn">Warning toast</button>
+              <button class="pill" data-action="modal" data-title="Confirm action"
+                data-body="&lt;p class=&quot;muted&quot;&gt;Modals trap focus, close on Escape or scrim click, and restore focus to the trigger.&lt;/p&gt;"
+                data-confirm="Confirm" data-confirm-toast="Confirmed">Open modal</button>
+              <button class="pill" data-tip="Tooltips appear on hover and keyboard focus">Hover me</button>
+            </div>
+          </div>
+
+          <div>
+            <p class="kicker faint">Sortable table</p>
+            <p class="metric__desc mt-8">Click a header to sort · type above to filter</p>
+            <div class="table-scroll mt-12">
+              <table class="data-table" data-sortable id="demo-table">
+                <thead><tr><th>Keyword</th><th>Vol/mo</th><th>CPC</th><th data-nosort>Status</th></tr></thead>
+                <tbody>
+                  <tr><td><b>whey protein India</b></td><td class="num">110000</td><td class="num">19</td><td><span class="status-chip status-chip--info"><span class="dot"></span>Cited</span></td></tr>
+                  <tr data-gaps-only data-show-when="on"><td><b>whey protein for weight loss</b></td><td class="num">60500</td><td class="num">22</td><td><span class="status-chip status-chip--bad"><span class="dot"></span>Gap</span></td></tr>
+                  <tr data-gaps-only data-show-when="on"><td><b>whey vs plant protein</b></td><td class="num">40500</td><td class="num">38</td><td><span class="status-chip status-chip--bad"><span class="dot"></span>Gap</span></td></tr>
+                  <tr><td><b>budget whey under ₹2000</b></td><td class="num">5100</td><td class="num">14</td><td><span class="status-chip status-chip--info"><span class="dot"></span>Cited</span></td></tr>
+                  <tr data-gaps-only data-show-when="on"><td><b>third-party tested whey</b></td><td class="num">4400</td><td class="num">55</td><td><span class="status-chip status-chip--bad"><span class="dot"></span>Gap</span></td></tr>
+                </tbody>
+              </table>
+              <div class="empty" data-search-empty hidden>
+                <div class="empty__title">No rows match</div>
+                <p class="empty__text">Try a shorter term or clear the filter.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__head"><div><h3 class="card__title">Element naming</h3><p class="card__subtitle">Class names carried over from the source design system</p></div></div>
+        <table class="data-table">
+          <thead><tr><th>Class</th><th>Role</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">.sidebar / .nav-item / .nav-section-label</td><td>Left navigation shell and its grouped items</td></tr>
+            <tr><td class="mono">.topbar / .page-title / .page-subtitle / .tabs</td><td>Header row, page heading block, tab strip</td></tr>
+            <tr><td class="mono">.card / .card__head / .card__title / .card__subtitle / .card__aside</td><td>Panel container and its header parts</td></tr>
+            <tr><td class="mono">.metric__label / __desc / __value / __delta / __compare</td><td>The big-number block</td></tr>
+            <tr><td class="mono">.stat-card / .stat-card__icon</td><td>KPI tile: card + metric + top accent rule</td></tr>
+            <tr><td class="mono">.pill / .chip / .tag / .status-chip / .engine-chip</td><td>Buttons and labels, smallest to most semantic</td></tr>
+            <tr><td class="mono">.legend / .legend__dot / .legend__value</td><td>Chart legends, inline or stacked</td></tr>
+            <tr><td class="mono">.rank-list / .rank-row / __index / __label / __value</td><td>The "Global Volume" ranked list</td></tr>
+            <tr><td class="mono">.data-table</td><td>Dense tabular data</td></tr>
+            <tr><td class="mono">.query-row / .meter / .note / .kicker / .finding</td><td>Query lists, progress bars, callouts, evidence blocks</td></tr>
+            <tr><td class="mono">.acc-row / .action-card / .syncbar / .media-tile</td><td>Accordion, plan item, footer bar, image placeholder</td></tr>
+            <tr><td class="mono">.alert / .alert__title / .alert__action</td><td><b>Tier 1</b> — the one thing that must be read first</td></tr>
+            <tr><td class="mono">.metric-strip / __cell / __value / __cell--flag</td><td><b>Tier 1</b> — headline metrics in one bordered row</td></tr>
+            <tr><td class="mono">.readout</td><td><b>Tier 2</b> — the answer-first line at the top of a card</td></tr>
+            <tr><td class="mono">.disclosure / .disclosure__body / .card__more</td><td><b>Tier 3</b> — "Show more", "View details", collapsed by default</td></tr>
+            <tr><td class="mono">.section / .section__title / .section__note</td><td>Groups related cards without adding more chrome</td></tr>
+            <tr><td class="mono">.skeleton / .empty / .state-error / .stale-note</td><td>Loading, empty, error and stale-data states</td></tr>
+            <tr><td class="mono">.table-scroll</td><td>Wraps wide tables so they scroll instead of the page</td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="card">
+        <div class="card__head"><div><h3 class="card__title">Charts</h3><p class="card__subtitle">Declare a chart with <span class="mono">data-chart</span> + <span class="mono">data-config</span> — no external libraries</p></div></div>
+        <div class="grid grid--3 mt-8">
+          <div>
+            <p class="metric__label">donut</p>
+            <div class="chart mt-8" style="max-width:150px" data-chart="donut" data-config='{"size":150,"thickness":22,"centerBig":"2.7m","data":[{"value":210,"color":"#ff8000"},{"value":90,"color":"#23c4b2"},{"value":60,"color":"#63c132"},{"value":48,"color":"#a855f7"}]}'></div>
+          </div>
+          <div>
+            <p class="metric__label">gauge</p>
+            <div class="chart mt-8" style="max-width:96px" data-chart="gauge" data-config='{"value":45,"big":"45%","cap":"BLENDED","color":"#63c132","size":96}'></div>
+          </div>
+          <div>
+            <p class="metric__label">sparkline</p>
+            <div class="chart mt-8" style="max-width:92px" data-chart="sparkline" data-config='{"values":[24,26,28,30,32,34],"color":"#63c132"}'></div>
+          </div>
+        </div>
+        <p class="muted mt-16" style="font-size:12px;line-height:1.6">
+          Renderers: <span class="mono">donut</span>, <span class="mono">line</span>, <span class="mono">area</span>,
+          <span class="mono">barsH</span>, <span class="mono">barsV</span>, <span class="mono">bubble</span>,
+          <span class="mono">radar</span>, <span class="mono">sparkline</span>, <span class="mono">gauge</span>.
+          JSON can't hold functions, so axis formatters are named strings — <span class="mono">pct</span>,
+          <span class="mono">k</span>, <span class="mono">inr-k</span>, <span class="mono">inr-l</span>,
+          <span class="mono">srh</span>, <span class="mono">plain</span> — resolved in <span class="mono">charts.js</span>.
+        </p>
+      </article>
+
+    </div>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/ui.js"></script>
+</body>
+</html>

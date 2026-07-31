@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competitive Intelligence — BIU Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body
+  data-page="competitive"
+  data-title="Competitive Intelligence"
+  data-subtitle="Tracking rival pricing, creative, and tactical moves — August 2026"
+  data-tabs="Overview|Creative Wall|Pricing|Scraping Feed|Threats">
+<div class="app">
+  <main class="main">
+    <div class="content stack">
+
+      <!-- ===== TIER 1: what needs attention right now ===== -->
+      <div class="alert">
+        <span class="alert__icon">!</span>
+        <div class="alert__body">
+          <div class="alert__title">Mamaearth is undercutting us 15% on Vitamin C SKUs</div>
+          <p class="alert__text">Reps report the price drop as the primary objection — 7 deals lost, ₹12.6L at risk. It's our only competitor with a losing win rate (45%).</p>
+        </div>
+        <div class="alert__action"><button class="pill pill--primary" data-action="modal" data-title="Vitamin C price objection" data-body="&lt;p class=&quot;readout&quot;&gt;Mamaearth undercuts us 15% on Vitamin C-adjacent SKUs. Reps report the price drop as the primary objection.&lt;/p&gt;&lt;div class=&quot;rank-list mt-16&quot;&gt;&lt;div class=&quot;rank-row&quot;&gt;&lt;span class=&quot;rank-row__label&quot;&gt;Deals lost this quarter&lt;/span&gt;&lt;span class=&quot;rank-row__value&quot;&gt;7&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;rank-row&quot;&gt;&lt;span class=&quot;rank-row__label&quot;&gt;Revenue at risk&lt;/span&gt;&lt;span class=&quot;rank-row__value&quot;&gt;₹12.6L&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;rank-row&quot;&gt;&lt;span class=&quot;rank-row__label&quot;&gt;Win rate vs Mamaearth&lt;/span&gt;&lt;span class=&quot;rank-row__value&quot;&gt;45%&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" data-confirm="Send battlecard to reps" data-confirm-toast="Battlecard queued" data-confirm-text="Price-match counter sent to 12 reps.">Arm reps with counter</button></div>
+      </div>
+
+      <!-- ===== TIER 1: headline position, one strip not six cards ===== -->
+      <div class="metric-strip">
+        <div class="metric-strip__cell">
+          <div class="metric-strip__label">Share of voice</div>
+          <div class="metric-strip__value">35%</div>
+          <div class="metric-strip__foot"><span class="up">↑ 6pts</span> vs 6mo ago</div>
+        </div>
+        <div class="metric-strip__cell">
+          <div class="metric-strip__label">Win rate</div>
+          <div class="metric-strip__value">59%</div>
+          <div class="metric-strip__foot"><span class="up">↑ 2.1pts</span> ₹84L influenced</div>
+        </div>
+        <div class="metric-strip__cell metric-strip__cell--flag" style="--stat-tint:var(--tint-negative)">
+          <div class="metric-strip__label">Differentiation</div>
+          <div class="metric-strip__value">64<small>/100</small></div>
+          <div class="metric-strip__foot"><span class="down">↓ 6pts</span> 1 pillar at risk</div>
+        </div>
+        <div class="metric-strip__cell">
+          <div class="metric-strip__label">AI citation rate</div>
+          <div class="metric-strip__value">45%</div>
+          <div class="metric-strip__foot"><span class="up">↑ 4pts</span> 4 risk flags</div>
+        </div>
+        <div class="metric-strip__cell">
+          <div class="metric-strip__label">Content gaps</div>
+          <div class="metric-strip__value">3</div>
+          <div class="metric-strip__foot">₹6.4L/mo unclaimed</div>
+        </div>
+      </div>
+
+      <!-- ===== TIER 2: the three reads that drive decisions ===== -->
+      <section class="section">
+        <div class="section__head">
+          <h2 class="section__title">Where we stand</h2>
+          <span class="section__note">Expand any card for the evidence behind it</span>
+        </div>
+
+        <div class="grid grid--2">
+          <!-- SHARE OF VOICE -->
+          <article class="card">
+            <div class="card__head">
+              <div><h3 class="card__title">Share of voice by channel</h3></div>
+              <div style="text-align:right"><div class="metric__value metric__value--sm">35%</div></div>
+            </div>
+
+            <p class="readout">Search carries us at <b>45%</b>. <b>AI (20%)</b> and <b>PR (24%)</b> are the two channels where rivals still lead.</p>
+
+            <div class="chart mt-16" data-chart="barsH" data-config='{
+              "w":420,"rowH":30,"max":50,"fmt":"pct",
+              "rows":[
+                {"label":"Search","value":45,"color":"#0f7a4a"},
+                {"label":"Paid","value":40,"color":"#0f7a4a"},
+                {"label":"Social","value":30,"color":"#d99a2b"},
+                {"label":"PR","value":24,"color":"#c0553e"},
+                {"label":"AI","value":20,"color":"#c0553e"}
+              ]}'></div>
+
+            <details class="disclosure">
+              <summary><span class="lbl-closed">Show channel detail &amp; trend</span><span class="lbl-open">Hide detail</span></summary>
+              <div class="disclosure__body">
+                <div class="chart" data-chart="area" data-config='{
+                  "xLabels":["Mar","Apr","May","Jun","Jul","Aug"],"h":170,"yFmt":"pct",
+                  "series":[
+                    {"color":"#8a9a5b","values":[28,29,30,31,33,35]},
+                    {"color":"#d98878","values":[34,34,34,34,34,34]},
+                    {"color":"#9fc0e8","values":[22,23,23,24,24,25]},
+                    {"color":"#e8c98a","values":[26,26,27,27,28,28]}
+                  ]}'></div>
+                <div class="rank-list mt-12">
+                  <div class="rank-row"><span class="rank-row__label">Paid <span class="faint mono">(15%)</span></span><span class="rank-row__value"><b>40%</b> <span class="muted">vs 34% Mamaearth</span></span></div>
+                  <div class="rank-row"><span class="rank-row__label">Social <span class="faint mono">(25%)</span></span><span class="rank-row__value"><b>30%</b> <span class="muted">vs 35% Kapiva</span></span></div>
+                  <div class="rank-row"><span class="rank-row__label">Search <span class="faint mono">(35%)</span></span><span class="rank-row__value"><b>45%</b> <span class="muted">vs 33% Mamaearth</span></span></div>
+                  <div class="rank-row"><span class="rank-row__label">PR <span class="faint mono">(15%)</span></span><span class="rank-row__value"><b>24%</b> <span class="muted">vs 32% Mamaearth</span></span></div>
+                  <div class="rank-row"><span class="rank-row__label">AI <span class="faint mono">(10%)</span></span><span class="rank-row__value"><b>20%</b> <span class="muted">vs 26% WOW</span></span></div>
+                </div>
+                <p class="muted mt-12" style="font-size:12px;line-height:1.6">Blended share climbed 29% → 35% over 6 months while the tracked-competitor average slipped 34% → 31% — real pressure easing, not just our own growth.</p>
+              </div>
+            </details>
+          </article>
+
+          <!-- DIFFERENTIATION -->
+          <article class="card">
+            <div class="card__head">
+              <div><h3 class="card__title">Messaging differentiation</h3></div>
+              <div style="text-align:right">
+                <div class="metric__value metric__value--sm">64<small>/100</small></div>
+                <div class="metric__delta metric__delta--down">↓ 6pts</div>
+              </div>
+            </div>
+
+            <p class="readout"><b>Ritual/lifestyle has fallen to 51</b> — below the 55 commodity-risk line. Kapiva now scores 78 there, lifting our framing almost verbatim.</p>
+
+            <div class="chart mt-16" data-chart="barsH" data-config='{
+              "w":420,"rowH":30,"max":100,"fmt":"score",
+              "rows":[
+                {"label":"Ingredient purity","value":80,"color":"#0f7a4a"},
+                {"label":"Ayurvedic heritage","value":68,"color":"#0f7a4a"},
+                {"label":"Price value","value":50,"color":"#d99a2b"},
+                {"label":"Ritual/lifestyle","value":51,"color":"#c0553e"}
+              ]}'></div>
+            <p class="card__aside mt-8" style="white-space:normal">Our score per pillar · commodity risk below 55</p>
+
+            <details class="disclosure">
+              <summary><span class="lbl-closed">Compare against competitors</span><span class="lbl-open">Hide comparison</span></summary>
+              <div class="disclosure__body">
+                <div class="row" style="justify-content:center">
+                  <div class="chart" style="max-width:260px" data-chart="radar" data-config='{
+                    "size":250,
+                    "axes":["Ingredient purity","Ayurvedic heritage","Price value","Ritual/lifestyle"],
+                    "series":[
+                      {"color":"#63c132","values":[72,60,55,78],"fill":0.12},
+                      {"color":"#8a9a5b","values":[62,74,58,66],"fill":0.10},
+                      {"color":"#0a0a0a","values":[80,68,50,51],"fill":0.06},
+                      {"color":"#c0553e","values":[55,50,72,60],"fill":0.10}
+                    ]}'></div>
+                </div>
+                <div class="legend mt-12" style="justify-content:center">
+                  <span class="legend__item"><span class="legend__dot" style="background:#0a0a0a"></span> Us</span>
+                  <span class="legend__item"><span class="legend__dot" style="background:#63c132"></span> Kapiva</span>
+                  <span class="legend__item"><span class="legend__dot" style="background:#8a9a5b"></span> Mamaearth</span>
+                  <span class="legend__item"><span class="legend__dot" style="background:#c0553e"></span> WOW Skin Science</span>
+                </div>
+                <p class="muted mt-12" style="font-size:12px;line-height:1.6">Spotted Jul 25: Kapiva's 'Gut Health Kit' and 'Festive Detox Bundle' pages lift our Ritual/lifestyle framing almost verbatim. 9 days in the danger zone.</p>
+              </div>
+            </details>
+
+            <button class="card__more" data-action="send-to-plan" data-item="Refresh Ritual/lifestyle messaging">Refresh Ritual/lifestyle messaging</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== TIER 2: opportunities ===== -->
+      <section class="section">
+        <div class="section__head">
+          <h2 class="section__title">Where the openings are</h2>
+        </div>
+
+        <div class="grid grid--2">
+          <article class="card">
+            <div class="card__head">
+              <div><h3 class="card__title">Content gaps</h3></div>
+              <div style="text-align:right"><div class="metric__value metric__value--sm">₹6.4L<small>/mo</small></div></div>
+            </div>
+            <p class="readout">3 topics with real demand where <b>we have zero presence</b>. Kapiva owns the biggest.</p>
+
+            <div class="rank-list mt-16">
+              <div class="rank-row rank-row--link"><span class="legend__dot" style="background:#e5484d"></span><span class="rank-row__label">Ayurvedic protein for weight gain</span><span class="rank-row__value">₹6.4L</span></div>
+              <div class="rank-row rank-row--link"><span class="legend__dot" style="background:#e5484d"></span><span class="rank-row__label">Gut health kits</span><span class="rank-row__value">₹4.1L</span></div>
+              <div class="rank-row rank-row--link"><span class="legend__dot" style="background:#e5484d"></span><span class="rank-row__label">Festive detox bundles</span><span class="rank-row__value">₹2.8L</span></div>
+            </div>
+
+            <details class="disclosure">
+              <summary><span class="lbl-closed">Show all 7 tracked topics</span><span class="lbl-open">Show top 3 only</span></summary>
+              <div class="disclosure__body">
+                <div class="chart" data-chart="bubble" data-config='{
+                  "w":560,"h":230,"xMax":100,"yMax":800,
+                  "xLabel":"Competitor content power","yFmt":"inr-k","xFmt":"plain",
+                  "points":[
+                    {"x":78,"y":690,"r":9,"color":"#e5484d"},
+                    {"x":72,"y":600,"r":8,"color":"#e5484d"},
+                    {"x":62,"y":455,"r":7,"color":"#e5484d"},
+                    {"x":58,"y":420,"r":7,"color":"#8a9a5b"},
+                    {"x":68,"y":400,"r":8,"color":"#8a9a5b"},
+                    {"x":36,"y":250,"r":7,"color":"#8a9a5b"},
+                    {"x":44,"y":215,"r":6,"color":"#8a9a5b"}
+                  ]}'></div>
+                <p class="muted mt-8" style="font-size:12px;line-height:1.6">Red = no presence. We're also invisible in AI answer boxes for the weight-gain and gut-health queries — the same two topics carrying the highest gap index.</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="card">
+            <div class="card__head">
+              <div><h3 class="card__title">Rising topics</h3></div>
+              <span class="card__aside">competitor-funded</span>
+            </div>
+            <p class="readout">Three topics are spiking <b>with real money behind them</b> — not chatter.</p>
+
+            <div class="rank-list mt-16">
+              <div class="rank-row rank-row--link">
+                <span class="rank-row__label">ACV gummies<div class="metric__desc">WOW's Sept 5 SKU launch</div></span>
+                <span class="rank-row__value" style="color:#b35a00">↑ 375%</span>
+              </div>
+              <div class="rank-row rank-row--link">
+                <span class="rank-row__label">Festive detox bundles<div class="metric__desc">Kapiva bundle page indexing</div></span>
+                <span class="rank-row__value" style="color:#b35a00">↑ 560%</span>
+              </div>
+              <div class="rank-row rank-row--link">
+                <span class="rank-row__label">Gut health kits<div class="metric__desc">Kapiva launch</div></span>
+                <span class="rank-row__value" style="color:#b35a00">↑ 109%</span>
+              </div>
+            </div>
+
+            <details class="disclosure">
+              <summary><span class="lbl-closed">Show momentum vs. investment</span><span class="lbl-open">Hide chart</span></summary>
+              <div class="disclosure__body">
+                <div class="chart" data-chart="bubble" data-config='{
+                  "w":560,"h":200,"xMax":600,"yMax":80,
+                  "xLabel":"Trend growth rate","xFmt":"pct","yFmt":"plain",
+                  "points":[
+                    {"x":140,"y":66,"r":9,"color":"#e5484d"},
+                    {"x":330,"y":62,"r":8,"color":"#e5484d"},
+                    {"x":470,"y":56,"r":8,"color":"#e5484d"},
+                    {"x":40,"y":20,"r":7,"color":"#8a9a5b"}
+                  ]}'></div>
+                <p class="muted mt-8" style="font-size:12px;line-height:1.6">Ayurvedic protein, our core category, is flat at 20% growth — the fight is happening in adjacent categories we don't yet occupy.</p>
+              </div>
+            </details>
+
+            <button class="card__more" data-action="send-to-plan" data-item="Ship a competing festive bundle page">Fast-follow with a competing bundle page</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== TIER 3: supporting analysis, collapsed by default ===== -->
+      <section class="section">
+        <div class="section__head">
+          <h2 class="section__title">Deeper analysis</h2>
+          <span class="section__note">Collapsed — open what you need</span>
+        </div>
+
+        <article class="card">
+          <details class="disclosure" style="border-top:none;margin-top:0">
+            <summary style="padding-top:0">
+              <span style="font-size:13px;font-weight:600;color:var(--text-primary);flex:1">Audience overlap &amp; engagement</span>
+              <span class="muted" style="margin-right:8px">Mamaearth is our real rival — 38% shared, losing 54/46</span>
+            </summary>
+            <div class="disclosure__body">
+              <div class="grid grid--2" style="gap:20px">
+                <div>
+                  <p class="card__aside" style="white-space:normal">Audience overlap, by competitor</p>
+                  <svg viewBox="0 0 240 150" width="100%" style="margin-top:8px">
+                    <circle cx="70"  cy="70" r="52" fill="#5b9dff" fill-opacity=".22" stroke="#5b9dff" stroke-opacity=".5"/>
+                    <circle cx="112" cy="70" r="44" fill="#5b9dff" fill-opacity=".28" stroke="#5b9dff" stroke-opacity=".5"/>
+                    <circle cx="150" cy="70" r="38" fill="#5b9dff" fill-opacity=".34" stroke="#5b9dff" stroke-opacity=".5"/>
+                    <circle cx="182" cy="70" r="32" fill="#3b7fd4" fill-opacity=".55"/>
+                    <text x="52"  y="74" font-size="9" fill="#0a0a0a" text-anchor="middle">Mamaearth</text>
+                    <text x="112" y="74" font-size="9" fill="#0a0a0a" text-anchor="middle">Us</text>
+                    <text x="150" y="74" font-size="9" fill="#0a0a0a" text-anchor="middle">Kapiva</text>
+                    <text x="182" y="66" font-size="8" fill="#fff" text-anchor="middle">WOW Skin</text>
+                    <text x="182" y="76" font-size="8" fill="#fff" text-anchor="middle">Science</text>
+                  </svg>
+                </div>
+                <div>
+                  <p class="card__aside" style="white-space:normal">Engagement share within the overlap</p>
+                  <div class="chart mt-8" data-chart="barsH" data-config='{
+                    "w":300,"rowH":26,"max":60,"fmt":"pct","groupGap":10,
+                    "rows":[
+                      {"label":"Mamaearth","value":54,"color":"#0f7a4a"},
+                      {"value":46,"color":"#c0553e"},
+                      {"label":"Kapiva","value":48,"color":"#0f7a4a"},
+                      {"value":38,"color":"#c0553e"},
+                      {"label":"WOW Skin Sci.","value":52,"color":"#0f7a4a"},
+                      {"value":30,"color":"#c0553e"}
+                    ]}'></div>
+                  <div class="legend mt-8">
+                    <span class="legend__item"><span class="legend__dot" style="background:#0f7a4a"></span> Them</span>
+                    <span class="legend__item"><span class="legend__dot" style="background:#c0553e"></span> Us</span>
+                  </div>
+                </div>
+              </div>
+              <p class="muted mt-12" style="font-size:12px;line-height:1.6">Mamaearth is our real audience rival, not just a category competitor — 38% of our followers also follow them, and they win that shared audience 54/46. Kapiva and WOW overlap less (27%, 22%) and we win engagement in both pockets. <b style="color:var(--text-primary)">Prioritize a co-engagement push aimed at the Mamaearth overlap.</b></p>
+            </div>
+          </details>
+
+          <details class="disclosure">
+            <summary>
+              <span style="font-size:13px;font-weight:600;color:var(--text-primary);flex:1">AI citation rate by engine</span>
+              <span class="muted" style="margin-right:8px">45% blended · Gemini &amp; AI Overviews lag</span>
+            </summary>
+            <div class="disclosure__body">
+              <div class="chart" data-chart="barsV" data-config='{
+                "w":760,"h":220,"yFmt":"plain",
+                "groups":["ChatGPT","Perplexity","Gemini","AI Overviews","Claude"],
+                "series":[
+                  {"color":"#c0553e","values":[30,10,8,40,62]},
+                  {"color":"#0f7a4a","values":[22,58,40,42,10]},
+                  {"color":"#9fbf8f","values":[46,20,18,30,12]},
+                  {"color":"#0a0a0a","values":[38,28,34,44,8]}
+                ]}'></div>
+              <div class="legend mt-12" style="justify-content:center">
+                <span class="legend__item"><span class="legend__dot" style="background:#0a0a0a"></span> You</span>
+                <span class="legend__item"><span class="legend__dot" style="background:#c0553e"></span> WOW Skin Science</span>
+                <span class="legend__item"><span class="legend__dot" style="background:#0f7a4a"></span> Kapiva</span>
+                <span class="legend__item"><span class="legend__dot" style="background:#9fbf8f"></span> Mamaearth</span>
+              </div>
+              <p class="muted mt-12" style="font-size:12px;line-height:1.6">Gemini (36%) and AI Overviews (35%) both lag, with Mamaearth cited more often than us on both. 4 answers were factually wrong or outdated — including one citing a discontinued SKU as current. <b style="color:var(--text-primary)">Ship a Gemini/AI-Overview content refresh with structured data and a current SKU list.</b></p>
+            </div>
+          </details>
+
+          <details class="disclosure">
+            <summary>
+              <span style="font-size:13px;font-weight:600;color:var(--text-primary);flex:1">Win rate &amp; influenced revenue</span>
+              <span class="muted" style="margin-right:8px">59% blended · ₹84L influenced</span>
+            </summary>
+            <div class="disclosure__body">
+              <div class="chart" data-chart="barsV" data-config='{
+                "w":760,"h":230,"yFmt":"plain",
+                "groups":["Mamaearth","WOW Skin Science","Kapiva","Wellbeing Nutrition"],
+                "series":[
+                  {"color":"#16a34a","values":[8,14,9,12]},
+                  {"color":"#e5484d","values":[11,6,9,5]}
+                ]}'></div>
+              <div class="legend mt-12" style="justify-content:center">
+                <span class="legend__item"><span class="legend__dot" style="background:#16a34a"></span> Won</span>
+                <span class="legend__item"><span class="legend__dot" style="background:#e5484d"></span> Lost</span>
+              </div>
+              <p class="muted mt-12" style="font-size:12px;line-height:1.6">Mamaearth sits at 45% — the only competitor where we lose more than we win. 41 of 96 battlecard deals closed, influencing ₹84L in revenue.</p>
+            </div>
+          </details>
+        </article>
+      </section>
+
+      <div class="syncbar">
+        <span>Synced August 2026 · consolidation wave</span>
+        <div class="actions">
+          <button class="pill" data-action="modal" data-title="Share industry brief" data-body="&lt;p class=&quot;muted&quot;&gt;Generates a PDF summary of this view and copies a shareable link scoped to your workspace.&lt;/p&gt;&lt;div class=&quot;note mt-16&quot;&gt;Recipients see the same tier-1 alert and metrics, without your saved filters.&lt;/div&gt;" data-confirm="Copy link" data-confirm-toast="Link copied" data-confirm-text="Anyone in your workspace can open this brief.">Share brief</button>
+          <button class="pill pill--primary" data-action="export">Export deck</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/ui.js"></script>
+</body>
+</html>
